@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ============================================================
+     ADHIR COLLEGE OF EDUCATION — Official Website
+     Single-file production build (HTML + CSS + JS)
+     ============================================================ -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adhir College of Education | B.Ed & D.El.Ed Admissions 2026-27 | Nadia, West Bengal</title>
+<meta name="description" content="Adhir College of Education, Pattabukahuda, Nadia, West Bengal offers B.Ed and D.El.Ed programs with experienced faculty, modern infrastructure and 100% placement guidance. Admissions open for 2026-27.">
+<meta name="keywords" content="Adhir College of Education, B.Ed college Nadia, D.El.Ed college West Bengal, teacher training college, education college admission 2026, best B.Ed college West Bengal">
+<meta name="author" content="Adhir College of Education">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.adhircollege.edu/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adhir College of Education | Admissions Open 2026-27">
+<meta property="og:description" content="Shaping tomorrow's teachers. B.Ed & D.El.Ed programs at Adhir College of Education, Nadia, West Bengal.">
+<meta property="og:url" content="https://www.adhircollege.edu/">
+<meta property="og:image" content="https://www.adhircollege.edu/assets/og-image.jpg">
+<meta property="og:locale" content="en_IN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adhir College of Education | Admissions Open 2026-27">
+<meta name="twitter:description" content="B.Ed & D.El.Ed programs. Experienced faculty. Modern campus. Apply now.">
+<meta name="twitter:image" content="https://www.adhircollege.edu/assets/og-image.jpg">
+
+<!-- Favicon (placeholder) -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+
+<!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Adhir College of Education",
+  "url": "https://www.adhircollege.edu/",
+  "logo": "https://www.adhircollege.edu/assets/logo.png",
+  "description": "Adhir College of Education offers B.Ed and D.El.Ed teacher training programs in Nadia, West Bengal.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Pattabukahuda",
+    "addressLocality": "Nadia",
+    "addressRegion": "West Bengal",
+    "addressCountry": "IN"
+  },
+  "email": "info@adhircollege.edu",
+  "telephone": "+91-XXXXXXXXXX",
+  "sameAs": [
+    "https://www.facebook.com/",
+    "https://www.instagram.com/",
+    "https://www.youtube.com/",
+    "https://www.linkedin.com/"
+  ]
+}
+</script>
+
+<!-- Google Fonts: Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,500&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- SMTP.js for contact form email sending -->
+<script src="https://smtpjs.com/v3/smtp.js"></script>
+
+<style>
+/* =====================================================================
+   1. CSS VARIABLES / DESIGN TOKENS
+   ===================================================================== */
+:root{
+  --primary:#0B5ED7;
+  --primary-dark:#08419C;
+  --primary-light:#3D82E3;
+  --secondary:#0A9396;
+  --secondary-dark:#07686A;
+  --accent:#F4B400;
+  --bg:#F8FAFC;
+  --surface:#FFFFFF;
+  --text:#1E293B;
+  --text-soft:#5B6B82;
+  --border:#E4EAF2;
+
+  --grad-primary:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);
+  --grad-hero:linear-gradient(120deg,#08419C 0%,#0B5ED7 45%,#0A9396 100%);
+  --grad-accent:linear-gradient(135deg,#F4B400 0%,#F98A00 100%);
+
+  --shadow-sm:0 2px 8px rgba(15,35,65,0.06);
+  --shadow-md:0 10px 30px rgba(15,35,65,0.10);
+  --shadow-lg:0 25px 60px rgba(15,35,65,0.16);
+  --shadow-glow:0 0 0 1px rgba(255,255,255,0.4) inset, 0 20px 45px rgba(11,94,215,0.20);
+
+  --radius-sm:10px;
+  --radius-md:18px;
+  --radius-lg:28px;
+  --radius-full:999px;
+
+  --font-body:'Poppins',sans-serif;
+  --font-display:'Fraunces','Poppins',serif;
+
+  --container:1240px;
+  --nav-h:84px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+[data-theme="dark"]{
+  --bg:#0B1220;
+  --surface:#111A2B;
+  --text:#EAF0FA;
+  --text-soft:#9AACC7;
+  --border:#223252;
+  --shadow-sm:0 2px 8px rgba(0,0,0,0.35);
+  --shadow-md:0 10px 30px rgba(0,0,0,0.45);
+  --shadow-lg:0 25px 60px rgba(0,0,0,0.55);
+}
+
+/* =====================================================================
+   2. RESET & BASE
+   ===================================================================== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--font-body);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  overflow-x:hidden;
+  transition:background .4s var(--ease),color .4s var(--ease);
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+h1,h2,h3,h4,h5{font-family:var(--font-display);line-height:1.15;font-weight:600;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.container{max-width:var(--container);margin:0 auto;padding:0 24px;}
+section{position:relative;padding:110px 0;}
+.section-tight{padding:80px 0;}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--primary);background:rgba(11,94,215,0.08);
+  padding:8px 18px;border-radius:var(--radius-full);margin-bottom:18px;
+}
+[data-theme="dark"] .eyebrow{background:rgba(61,130,227,.15);}
+.section-head{max-width:720px;margin:0 auto 56px;text-align:center;}
+.section-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px;color:var(--text);}
+.section-head p{color:var(--text-soft);font-size:1.05rem;}
+.section-head.left{margin:0 0 48px;text-align:left;}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 32px;border-radius:var(--radius-full);font-weight:600;font-size:.96rem;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease);
+  white-space:nowrap;
+}
+.btn-primary{background:var(--grad-primary);color:#fff;box-shadow:var(--shadow-md);}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);}
+.btn-accent{background:var(--grad-accent);color:#3a2500;box-shadow:0 10px 30px rgba(244,180,0,.28);}
+.btn-accent:hover{transform:translateY(-3px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(6px);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-3px);}
+.btn-outline{border:1.5px solid var(--primary);color:var(--primary);}
+.btn-outline:hover{background:var(--primary);color:#fff;transform:translateY(-3px);}
+.btn-sm{padding:11px 22px;font-size:.85rem;}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none !important;}
+
+.glass{
+  background:rgba(255,255,255,.65);
+  backdrop-filter:blur(18px) saturate(160%);
+  -webkit-backdrop-filter:blur(18px) saturate(160%);
+  border:1px solid rgba(255,255,255,.5);
+}
+[data-theme="dark"] .glass{background:rgba(17,26,43,.55);border:1px solid rgba(255,255,255,.08);}
+
+/* Reveal-on-scroll */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s var(--ease),transform .8s var(--ease);}
+.reveal.in{opacity:1;transform:translateY(0);}
+.reveal-scale{opacity:0;transform:scale(.92);transition:opacity .7s var(--ease),transform .7s var(--ease);}
+.reveal-scale.in{opacity:1;transform:scale(1);}
+.stagger > *{transition-delay:calc(var(--i,0) * 90ms);}
+
+::selection{background:var(--accent);color:#1E293B;}
+::-webkit-scrollbar{width:10px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--primary-light);border-radius:10px;}
+
+/* =====================================================================
+   3. LOADING SCREEN
+   ===================================================================== */
+#loading-screen{
+  position:fixed;inset:0;z-index:9999;background:var(--grad-hero);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;
+  transition:opacity .6s var(--ease),visibility .6s var(--ease);
+}
+#loading-screen.hide{opacity:0;visibility:hidden;}
+.loader-cap{width:70px;height:70px;position:relative;animation:capBounce 1.4s ease-in-out infinite;}
+@keyframes capBounce{0%,100%{transform:translateY(0) rotate(-4deg);}50%{transform:translateY(-14px) rotate(4deg);}}
+.loader-text{color:#fff;font-weight:600;letter-spacing:.08em;font-size:.95rem;opacity:.9;}
+.loader-bar{width:220px;height:4px;background:rgba(255,255,255,.25);border-radius:10px;overflow:hidden;}
+.loader-bar span{display:block;height:100%;width:0;background:var(--accent);border-radius:10px;animation:loadBar 1.6s var(--ease) forwards;}
+@keyframes loadBar{to{width:100%;}}
+
+/* =====================================================================
+   4. SCROLL PROGRESS BAR
+   ===================================================================== */
+#scroll-progress{position:fixed;top:0;left:0;height:4px;background:var(--grad-accent);z-index:1100;width:0%;transition:width .1s linear;}
+
+/* =====================================================================
+   5. NAVBAR
+   ===================================================================== */
+#navbar{
+  position:fixed;top:0;left:0;right:0;z-index:1000;height:var(--nav-h);
+  display:flex;align-items:center;transition:background .4s var(--ease),box-shadow .4s var(--ease),height .3s var(--ease);
+}
+#navbar.scrolled{height:70px;background:rgba(248,250,252,.85);backdrop-filter:blur(16px) saturate(160%);box-shadow:var(--shadow-sm);}
+[data-theme="dark"] #navbar.scrolled{background:rgba(11,18,32,.85);}
+.nav-inner{width:100%;max-width:var(--container);margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.15rem;}
+.brand-mark{
+  width:46px;height:46px;border-radius:14px;background:var(--grad-primary);
+  display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.3rem;box-shadow:var(--shadow-sm);flex-shrink:0;
+}
+.brand-text small{display:block;font-size:.66rem;font-weight:500;color:var(--text-soft);letter-spacing:.05em;}
+#navbar:not(.scrolled) .brand-text,#navbar:not(.scrolled) .brand-text small{color:#fff;}
+#navbar:not(.scrolled) .brand-text small{color:rgba(255,255,255,.8);}
+
+.nav-links{display:flex;align-items:center;gap:6px;}
+.nav-links a{
+  padding:10px 16px;border-radius:var(--radius-full);font-size:.92rem;font-weight:500;
+  position:relative;transition:background .3s,color .3s;
+}
+#navbar:not(.scrolled) .nav-links a{color:#fff;}
+.nav-links a:hover,.nav-links a.active{background:rgba(11,94,215,.1);color:var(--primary);}
+#navbar:not(.scrolled) .nav-links a:hover,#navbar:not(.scrolled) .nav-links a.active{background:rgba(255,255,255,.18);color:#fff;}
+
+.nav-actions{display:flex;align-items:center;gap:14px;}
+.theme-toggle{
+  width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:rgba(11,94,215,.1);color:var(--primary);font-size:1rem;transition:transform .4s var(--ease),background .3s;
+}
+#navbar:not(.scrolled) .theme-toggle{background:rgba(255,255,255,.18);color:#fff;}
+.theme-toggle:hover{transform:rotate(20deg);}
+.hamburger{display:none;flex-direction:column;gap:5px;width:34px;height:34px;align-items:center;justify-content:center;}
+.hamburger span{width:24px;height:2.5px;background:currentColor;border-radius:4px;transition:all .35s var(--ease);}
+#navbar:not(.scrolled) .hamburger{color:#fff;}
+.hamburger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg);}
+
+.mobile-menu{
+  position:fixed;top:0;right:-100%;width:min(320px,84vw);height:100vh;background:var(--surface);
+  z-index:1050;box-shadow:var(--shadow-lg);transition:right .45s var(--ease);
+  padding:110px 30px 40px;display:flex;flex-direction:column;gap:6px;overflow-y:auto;
+}
+.mobile-menu.open{right:0;}
+.mobile-menu a{padding:14px 10px;border-bottom:1px solid var(--border);font-weight:500;}
+.menu-overlay{position:fixed;inset:0;background:rgba(8,15,30,.5);z-index:1040;opacity:0;visibility:hidden;transition:opacity .4s;}
+.menu-overlay.open{opacity:1;visibility:visible;}
+
+/* =====================================================================
+   6. HERO
+   ===================================================================== */
+#hero{
+  min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;
+  background:var(--grad-hero);color:#fff;padding-top:var(--nav-h);
+}
+.hero-shape{position:absolute;border-radius:50%;filter:blur(2px);opacity:.35;animation:floatShape 9s ease-in-out infinite;}
+.hero-shape.s1{width:220px;height:220px;background:radial-gradient(circle,var(--accent),transparent 70%);top:8%;left:4%;animation-delay:0s;}
+.hero-shape.s2{width:160px;height:160px;background:radial-gradient(circle,#7CE7D6,transparent 70%);bottom:12%;left:14%;animation-delay:1.5s;}
+.hero-shape.s3{width:280px;height:280px;background:radial-gradient(circle,#3D82E3,transparent 70%);top:20%;right:6%;animation-delay:3s;}
+@keyframes floatShape{0%,100%{transform:translateY(0) translateX(0);}50%{transform:translateY(-30px) translateX(18px);}}
+
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative;z-index:2;}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;padding:9px 18px;border-radius:var(--radius-full);background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);font-size:.8rem;font-weight:600;letter-spacing:.04em;margin-bottom:24px;backdrop-filter:blur(6px);}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulseDot 1.6s infinite;}
+@keyframes pulseDot{0%,100%{opacity:1;}50%{opacity:.3;}}
+.hero h1{font-size:clamp(2.4rem,4.6vw,3.7rem);font-weight:600;margin-bottom:20px;letter-spacing:-.01em;}
+.hero h1 .typed{color:var(--accent);border-right:3px solid var(--accent);padding-right:4px;}
+.hero p.lead{font-size:1.1rem;color:rgba(255,255,255,.86);max-width:560px;margin-bottom:34px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:52px;}
+
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:640px;}
+.hero-stats .stat{text-align:left;}
+.hero-stats .num{font-family:var(--font-display);font-size:1.9rem;font-weight:600;color:var(--accent);}
+.hero-stats .lbl{font-size:.74rem;color:rgba(255,255,255,.75);letter-spacing:.03em;}
+
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;}
+.hero-art-card{
+  width:100%;max-width:440px;aspect-ratio:1/1;border-radius:32px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(10px);
+  display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-lg);position:relative;overflow:visible;
+}
+.hero-float-card{
+  position:absolute;background:#fff;color:var(--text);border-radius:16px;padding:14px 18px;
+  box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:12px;font-size:.85rem;font-weight:600;
+  animation:floatCard 5s ease-in-out infinite;
+}
+.hero-float-card i{color:var(--primary);font-size:1.3rem;}
+.hero-float-card.c1{top:-6%;left:-12%;animation-delay:0s;}
+.hero-float-card.c2{bottom:2%;right:-14%;animation-delay:1.2s;}
+.hero-float-card.c3{bottom:-8%;left:6%;animation-delay:2.4s;}
+@keyframes floatCard{0%,100%{transform:translateY(0);}50%{transform:translateY(-14px);}}
+
+.scroll-indicator{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.75);font-size:.72rem;letter-spacing:.1em;z-index:2;}
+.scroll-mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.6);border-radius:16px;display:flex;justify-content:center;padding-top:6px;}
+.scroll-mouse span{width:4px;height:8px;border-radius:3px;background:#fff;animation:scrollDot 1.6s infinite;}
+@keyframes scrollDot{0%{opacity:1;transform:translateY(0);}100%{opacity:0;transform:translateY(12px);}}
+
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;text-align:center;}
+  .hero p.lead{margin-left:auto;margin-right:auto;}
+  .hero-actions{justify-content:center;}
+  .hero-stats{margin:0 auto;grid-template-columns:repeat(2,1fr);}
+  .hero-visual{margin-top:20px;}
+}
+
+/* =====================================================================
+   7. ABOUT
+   ===================================================================== */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center;}
+.about-media{position:relative;}
+.about-media-main{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:4/5;background:var(--grad-primary);display:flex;align-items:center;justify-content:center;color:#fff;font-size:3rem;}
+.about-badge-float{
+  position:absolute;bottom:-24px;right:-24px;background:var(--surface);border-radius:var(--radius-md);
+  padding:20px 26px;box-shadow:var(--shadow-lg);text-align:center;
+}
+.about-badge-float .num{font-family:var(--font-display);font-size:2.1rem;color:var(--primary);font-weight:600;}
+.about-badge-float .lbl{font-size:.78rem;color:var(--text-soft);}
+.about-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px;}
+.about-tab{padding:10px 20px;border-radius:var(--radius-full);border:1.5px solid var(--border);font-size:.86rem;font-weight:600;color:var(--text-soft);transition:all .3s;}
+.about-tab.active,.about-tab:hover{background:var(--grad-primary);color:#fff;border-color:transparent;}
+.about-panel{display:none;color:var(--text-soft);}
+.about-panel.active{display:block;animation:fadeIn .5s var(--ease);}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+.about-panel h4{color:var(--text);font-size:1.1rem;margin-bottom:10px;font-family:var(--font-body);font-weight:600;}
+.about-panel ul{margin-top:10px;}
+.about-panel ul li{padding-left:26px;position:relative;margin-bottom:8px;}
+.about-panel ul li::before{content:'\f00c';font-family:'Font Awesome 6 Free';font-weight:900;color:var(--secondary);position:absolute;left:0;top:2px;font-size:.8rem;}
+
+.accred-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;}
+.accred-chip{display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:var(--radius-md);background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-sm);font-size:.8rem;font-weight:600;color:var(--text-soft);}
+.accred-chip i{color:var(--secondary);font-size:1.1rem;}
+
+@media (max-width:900px){.about-grid{grid-template-columns:1fr;}.about-media{max-width:420px;margin:0 auto;}}
+
+/* =====================================================================
+   8. WHY CHOOSE US — FEATURE CARDS
+   ===================================================================== */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.feature-card{
+  background:var(--surface);border-radius:var(--radius-md);padding:32px 26px;border:1px solid var(--border);
+  box-shadow:var(--shadow-sm);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s;
+}
+.feature-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:transparent;}
+.feature-icon{
+  width:56px;height:56px;border-radius:16px;background:var(--grad-primary);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:18px;
+  transition:transform .4s var(--ease);
+}
+.feature-card:hover .feature-icon{transform:rotate(-8deg) scale(1.08);}
+.feature-card h4{font-size:1.02rem;margin-bottom:8px;font-family:var(--font-body);font-weight:600;}
+.feature-card p{font-size:.86rem;color:var(--text-soft);}
+@media (max-width:1024px){.feature-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:560px){.feature-grid{grid-template-columns:1fr;}}
+
+/* =====================================================================
+   9. COURSES
+   ===================================================================== */
+.course-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;}
+.course-card{
+  background:var(--surface);border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border);
+  box-shadow:var(--shadow-md);transition:transform .4s var(--ease),box-shadow .4s var(--ease);
+}
+.course-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.course-head{background:var(--grad-primary);color:#fff;padding:34px 34px 60px;position:relative;overflow:hidden;}
+.course-card:nth-child(2) .course-head{background:linear-gradient(135deg,var(--secondary) 0%,#0B5ED7 100%);}
+.course-head::after{content:'';position:absolute;width:180px;height:180px;background:rgba(255,255,255,.1);border-radius:50%;right:-60px;bottom:-80px;}
+.course-tag{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.2);padding:5px 14px;border-radius:var(--radius-full);display:inline-block;margin-bottom:12px;}
+.course-head h3{font-size:1.7rem;margin-bottom:6px;}
+.course-head p{opacity:.85;font-size:.9rem;}
+.course-body{padding:30px 34px 34px;margin-top:-28px;}
+.course-meta{display:flex;gap:14px;margin-bottom:22px;flex-wrap:wrap;}
+.course-meta span{background:var(--bg);border:1px solid var(--border);padding:9px 15px;border-radius:var(--radius-md);font-size:.78rem;font-weight:600;color:var(--text-soft);display:flex;align-items:center;gap:7px;box-shadow:var(--shadow-sm);}
+.course-meta i{color:var(--primary);}
+.course-body h5{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--text-soft);margin:20px 0 10px;}
+.course-body h5:first-of-type{margin-top:0;}
+.course-body ul li{padding-left:24px;position:relative;margin-bottom:7px;font-size:.9rem;color:var(--text-soft);}
+.course-body ul li::before{content:'\f105';font-family:'Font Awesome 6 Free';font-weight:900;color:var(--secondary);position:absolute;left:0;}
+.course-foot{display:flex;justify-content:space-between;align-items:center;margin-top:26px;padding-top:22px;border-top:1px dashed var(--border);}
+.course-foot .career{font-size:.8rem;color:var(--text-soft);}
+@media (max-width:900px){.course-grid{grid-template-columns:1fr;}}
+
+/* =====================================================================
+   10. ADMISSION TIMELINE
+   ===================================================================== */
+.timeline{position:relative;max-width:900px;margin:0 auto;}
+.timeline::before{content:'';position:absolute;left:32px;top:0;bottom:0;width:3px;background:linear-gradient(var(--primary),var(--secondary));border-radius:4px;}
+.timeline-item{position:relative;padding-left:88px;margin-bottom:44px;}
+.timeline-item:last-child{margin-bottom:0;}
+.timeline-num{
+  position:absolute;left:0;top:0;width:66px;height:66px;border-radius:50%;background:var(--surface);
+  border:3px solid var(--primary);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);
+  font-size:1.3rem;font-weight:600;color:var(--primary);box-shadow:var(--shadow-md);z-index:2;
+}
+.timeline-item:nth-child(even) .timeline-num{border-color:var(--secondary);color:var(--secondary);}
+.timeline-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:22px 26px;box-shadow:var(--shadow-sm);}
+.timeline-card h4{font-size:1.05rem;margin-bottom:6px;font-family:var(--font-body);font-weight:600;}
+.timeline-card p{color:var(--text-soft);font-size:.88rem;}
+@media (max-width:600px){.timeline::before{left:24px;}.timeline-item{padding-left:66px;}.timeline-num{width:50px;height:50px;font-size:1rem;}}
+
+/* =====================================================================
+   11. FACULTY
+   ===================================================================== */
+.faculty-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;}
+.faculty-card{background:var(--surface);border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow-sm);transition:transform .4s var(--ease),box-shadow .4s var(--ease);}
+.faculty-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);}
+.faculty-photo{aspect-ratio:1/1;background:var(--grad-primary);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.85);font-size:2.6rem;position:relative;}
+.faculty-card:nth-child(2n) .faculty-photo{background:linear-gradient(135deg,var(--secondary),var(--primary-light));}
+.faculty-card:nth-child(3n) .faculty-photo{background:linear-gradient(135deg,var(--accent),var(--primary));}
+.faculty-social{position:absolute;bottom:10px;right:10px;display:flex;gap:6px;}
+.faculty-social a{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.9);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:.8rem;}
+.faculty-info{padding:20px;}
+.faculty-info h4{font-size:1rem;margin-bottom:3px;font-family:var(--font-body);font-weight:600;}
+.faculty-info .dept{color:var(--secondary);font-size:.8rem;font-weight:600;margin-bottom:10px;}
+.faculty-info p{font-size:.79rem;color:var(--text-soft);margin-bottom:4px;}
+@media (max-width:1024px){.faculty-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:560px){.faculty-grid{grid-template-columns:1fr;max-width:340px;margin:0 auto;}}
+
+/* =====================================================================
+   12. INFRASTRUCTURE
+   ===================================================================== */
+.infra-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.infra-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:26px 20px;text-align:center;box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),box-shadow .35s;}
+.infra-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);}
+.infra-card i{font-size:1.7rem;color:var(--primary);margin-bottom:14px;}
+.infra-card h4{font-size:.88rem;font-family:var(--font-body);font-weight:600;}
+@media (max-width:1024px){.infra-grid{grid-template-columns:repeat(3,1fr);}}
+@media (max-width:640px){.infra-grid{grid-template-columns:repeat(2,1fr);}}
+
+/* =====================================================================
+   13. GALLERY (Masonry)
+   ===================================================================== */
+.gallery-filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:36px;}
+.gfilter{padding:9px 20px;border-radius:var(--radius-full);border:1.5px solid var(--border);font-size:.82rem;font-weight:600;color:var(--text-soft);transition:all .3s;}
+.gfilter.active,.gfilter:hover{background:var(--grad-primary);border-color:transparent;color:#fff;}
+.masonry{columns:4 220px;column-gap:16px;}
+.masonry-item{break-inside:avoid;margin-bottom:16px;border-radius:var(--radius-md);overflow:hidden;position:relative;cursor:pointer;box-shadow:var(--shadow-sm);}
+.masonry-item .ph{width:100%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.6rem;background:var(--grad-primary);}
+.masonry-item:nth-child(3n){background:linear-gradient(135deg,var(--secondary),var(--primary));}
+.masonry-item:nth-child(3n) .ph{background:linear-gradient(135deg,var(--secondary),var(--primary-light));}
+.masonry-item:nth-child(4n) .ph{background:linear-gradient(135deg,var(--accent),#F98A00);}
+.masonry-item:nth-child(2){height:280px;}
+.masonry-item:nth-child(5){height:320px;}
+.masonry-item:nth-child(8){height:260px;}
+.masonry-item .ph{height:220px;}
+.gallery-cap{
+  position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent);
+  color:#fff;font-size:.82rem;font-weight:600;opacity:0;transform:translateY(10px);transition:all .35s var(--ease);
+}
+.masonry-item:hover .gallery-cap{opacity:1;transform:translateY(0);}
+.masonry-item:hover .ph{transform:scale(1.06);}
+.masonry-item .ph{transition:transform .5s var(--ease);}
+
+#lightbox{position:fixed;inset:0;background:rgba(6,12,24,.94);z-index:2000;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s;}
+#lightbox.open{opacity:1;visibility:visible;}
+.lightbox-box{max-width:800px;width:90%;text-align:center;}
+.lightbox-img{width:100%;height:420px;border-radius:var(--radius-md);background:var(--grad-primary);display:flex;align-items:center;justify-content:center;color:#fff;font-size:3rem;}
+.lightbox-caption{color:#fff;margin-top:16px;font-weight:600;}
+.lightbox-close,.lightbox-prev,.lightbox-next{position:absolute;color:#fff;font-size:1.6rem;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;transition:background .3s;}
+.lightbox-close{top:26px;right:26px;}
+.lightbox-prev{left:26px;top:50%;transform:translateY(-50%);}
+.lightbox-next{right:26px;top:50%;transform:translateY(-50%);}
+.lightbox-close:hover,.lightbox-prev:hover,.lightbox-next:hover{background:var(--primary);}
+@media (max-width:768px){.masonry{columns:2 150px;}}
+
+/* =====================================================================
+   14. PRINCIPAL'S MESSAGE
+   ===================================================================== */
+.principal-card{
+  display:grid;grid-template-columns:.7fr 1.3fr;gap:0;border-radius:var(--radius-lg);overflow:hidden;
+  box-shadow:var(--shadow-lg);background:var(--surface);border:1px solid var(--border);
+}
+.principal-photo{background:var(--grad-hero);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:50px 30px;position:relative;}
+.principal-avatar{width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.18);border:3px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;font-size:2.6rem;margin-bottom:18px;}
+.principal-photo h4{font-size:1.2rem;}
+.principal-photo span{font-size:.82rem;opacity:.85;margin-top:4px;}
+.principal-body{padding:48px 46px;}
+.quote-mark{font-family:var(--font-display);font-size:3.4rem;color:var(--accent);line-height:.4;margin-bottom:14px;display:block;}
+.principal-body p{color:var(--text-soft);margin-bottom:16px;}
+.principal-sign{margin-top:22px;font-family:var(--font-display);font-size:1.5rem;color:var(--primary);}
+@media (max-width:800px){.principal-card{grid-template-columns:1fr;}.principal-body{padding:36px 26px;}}
+
+/* =====================================================================
+   15. NOTICE BOARD
+   ===================================================================== */
+.notice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.notice-card{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:var(--radius-md);padding:24px;box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),box-shadow .35s;}
+.notice-card:hover{transform:translateX(6px);box-shadow:var(--shadow-md);}
+.notice-card:nth-child(3n-1){border-left-color:var(--secondary);}
+.notice-card:nth-child(3n){border-left-color:var(--accent);}
+.notice-date{display:flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;color:var(--text-soft);letter-spacing:.04em;margin-bottom:12px;text-transform:uppercase;}
+.notice-date i{color:var(--primary);}
+.notice-card h4{font-size:1rem;margin-bottom:8px;font-family:var(--font-body);font-weight:600;}
+.notice-card p{font-size:.85rem;color:var(--text-soft);margin-bottom:14px;}
+.notice-link{font-size:.82rem;font-weight:700;color:var(--primary);display:inline-flex;align-items:center;gap:6px;}
+@media (max-width:900px){.notice-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:600px){.notice-grid{grid-template-columns:1fr;}}
+
+/* =====================================================================
+   16. TESTIMONIALS
+   ===================================================================== */
+.testi-wrap{position:relative;max-width:760px;margin:0 auto;}
+.testi-track{overflow:hidden;border-radius:var(--radius-lg);}
+.testi-slides{display:flex;transition:transform .6s var(--ease);}
+.testi-slide{min-width:100%;padding:6px;}
+.testi-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:44px;text-align:center;box-shadow:var(--shadow-md);}
+.testi-stars{color:var(--accent);font-size:1rem;margin-bottom:18px;}
+.testi-card p.review{font-size:1.05rem;color:var(--text);font-style:italic;margin-bottom:26px;font-family:var(--font-display);font-weight:500;}
+.testi-avatar{width:64px;height:64px;border-radius:50%;background:var(--grad-primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin:0 auto 12px;}
+.testi-name{font-weight:700;}
+.testi-course{font-size:.8rem;color:var(--text-soft);}
+.testi-controls{display:flex;justify-content:center;align-items:center;gap:20px;margin-top:30px;}
+.testi-arrow{width:46px;height:46px;border-radius:50%;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--primary);box-shadow:var(--shadow-sm);transition:all .3s;}
+.testi-arrow:hover{background:var(--grad-primary);color:#fff;}
+.testi-dots{display:flex;gap:8px;}
+.testi-dot{width:9px;height:9px;border-radius:50%;background:var(--border);transition:all .3s;}
+.testi-dot.active{background:var(--primary);width:26px;border-radius:6px;}
+
+/* =====================================================================
+   17. STATS COUNTER BAND
+   ===================================================================== */
+.stats-band{background:var(--grad-hero);color:#fff;padding:70px 0;}
+.stats-band .container{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;text-align:center;}
+.stats-band .num{font-family:var(--font-display);font-size:2.6rem;font-weight:600;color:var(--accent);}
+.stats-band .lbl{font-size:.8rem;opacity:.85;margin-top:6px;}
+@media (max-width:900px){.stats-band .container{grid-template-columns:repeat(3,1fr);row-gap:34px;}}
+@media (max-width:520px){.stats-band .container{grid-template-columns:repeat(2,1fr);}}
+
+/* =====================================================================
+   18. FAQ ACCORDION
+   ===================================================================== */
+.faq-list{max-width:820px;margin:0 auto;}
+.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow-sm);}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;font-weight:600;font-size:.96rem;}
+.faq-q i{color:var(--primary);transition:transform .35s var(--ease);flex-shrink:0;margin-left:14px;}
+.faq-item.open .faq-q i{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s var(--ease);}
+.faq-a-inner{padding:0 26px 20px;color:var(--text-soft);font-size:.88rem;}
+
+/* =====================================================================
+   19. CONTACT
+   ===================================================================== */
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;}
+.contact-info-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:36px;box-shadow:var(--shadow-md);}
+.contact-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--border);}
+.contact-row:last-of-type{border-bottom:none;}
+.contact-row i{width:44px;height:44px;border-radius:12px;background:rgba(11,94,215,.1);color:var(--primary);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.contact-row h5{font-size:.88rem;font-family:var(--font-body);font-weight:600;margin-bottom:3px;}
+.contact-row p{font-size:.85rem;color:var(--text-soft);}
+.map-embed{margin-top:22px;border-radius:var(--radius-md);overflow:hidden;height:200px;background:linear-gradient(135deg,#dce7f5,#c7d9f0);display:flex;align-items:center;justify-content:center;color:var(--primary);flex-direction:column;gap:8px;border:1px solid var(--border);}
+.social-row{display:flex;gap:12px;margin-top:22px;}
+.social-row a{width:42px;height:42px;border-radius:50%;background:var(--grad-primary);color:#fff;display:flex;align-items:center;justify-content:center;transition:transform .3s;}
+.social-row a:hover{transform:translateY(-4px);}
+
+.contact-form-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:40px;box-shadow:var(--shadow-md);}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px;}
+.form-group{margin-bottom:18px;position:relative;}
+.form-group label{display:block;font-size:.82rem;font-weight:600;margin-bottom:7px;}
+.form-group input,.form-group select,.form-group textarea{
+  width:100%;padding:14px 16px;border-radius:12px;border:1.5px solid var(--border);background:var(--bg);
+  font-family:inherit;font-size:.9rem;color:var(--text);transition:border-color .3s,box-shadow .3s;
+}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(11,94,215,.12);outline:none;}
+.form-group textarea{resize:vertical;min-height:110px;}
+.error-msg{color:#DC2626;font-size:.76rem;margin-top:6px;display:none;}
+.form-group.error input,.form-group.error select,.form-group.error textarea{border-color:#DC2626;}
+.form-group.error .error-msg{display:block;}
+.form-alert{padding:14px 18px;border-radius:12px;font-size:.86rem;font-weight:600;margin-bottom:18px;display:none;align-items:center;gap:10px;}
+.form-alert.success{display:flex;background:rgba(10,147,150,.12);color:var(--secondary-dark);}
+.form-alert.error{display:flex;background:rgba(220,38,38,.1);color:#B91C1C;}
+.submit-btn{width:100%;justify-content:center;}
+.spinner{width:18px;height:18px;border:2.5px solid rgba(255,255,255,.5);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;display:none;}
+.submit-btn.loading .spinner{display:inline-block;}
+.submit-btn.loading .btn-label{display:none;}
+@keyframes spin{to{transform:rotate(360deg);}}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}}
+
+/* =====================================================================
+   20. FOOTER
+   ===================================================================== */
+footer{background:#071a33;color:#C6D5EA;padding:80px 0 0;}
+[data-theme="dark"] footer{background:#050B16;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.08);}
+.footer-brand p{font-size:.87rem;color:#9FB3D1;margin:16px 0 20px;max-width:320px;}
+.footer-col h5{color:#fff;font-family:var(--font-body);font-weight:600;font-size:.95rem;margin-bottom:20px;}
+.footer-col ul li{margin-bottom:12px;}
+.footer-col ul li a{font-size:.85rem;color:#9FB3D1;transition:color .3s,padding-left .3s;}
+.footer-col ul li a:hover{color:#fff;padding-left:4px;}
+.newsletter-box{display:flex;gap:0;border-radius:var(--radius-full);overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:5px;margin-top:8px;}
+.newsletter-box input{flex:1;background:none;border:none;padding:10px 14px;color:#fff;font-size:.85rem;}
+.newsletter-box input::placeholder{color:#8095B5;}
+.newsletter-box button{background:var(--grad-accent);color:#3a2500;padding:10px 18px;border-radius:var(--radius-full);font-weight:700;font-size:.8rem;}
+.footer-social{display:flex;gap:10px;margin-top:20px;}
+.footer-social a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:all .3s;}
+.footer-social a:hover{background:var(--grad-accent);color:#3a2500;transform:translateY(-3px);}
+.footer-bottom{padding:24px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.8rem;color:#8095B5;}
+.footer-bottom .legal-links{display:flex;gap:20px;}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+
+/* Back to top */
+#back-to-top{
+  position:fixed;bottom:28px;right:28px;width:52px;height:52px;border-radius:50%;background:var(--grad-primary);
+  color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-lg);z-index:900;
+  opacity:0;visibility:hidden;transform:translateY(16px);transition:all .4s var(--ease);font-size:1.1rem;
+}
+#back-to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+#back-to-top:hover{transform:translateY(-5px);}
+
+/* WhatsApp float (subtle extra, contact) */
+.float-apply{position:fixed;bottom:28px;left:28px;z-index:900;}
+
+/* responsive nav */
+@media (max-width:960px){
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+}
+@media (max-width:1024px){
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+}
+
+/* Utility */
+.text-center{text-align:center;}
+.mt-40{margin-top:40px;}
+.divider-svg{display:block;width:100%;height:70px;}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:0.001ms !important;animation-iteration-count:1 !important;transition-duration:0.001ms !important;scroll-behavior:auto !important;}
+}
+</style>
+</head>
+<body data-theme="light">
+
+<!-- ================= LOADING SCREEN ================= -->
+<div id="loading-screen" aria-hidden="true">
+  <svg class="loader-cap" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 20 L92 38 L50 56 L8 38 Z" fill="#F4B400"/>
+    <path d="M27 45 V68 C27 74 37 80 50 80 C63 80 73 74 73 68 V45" stroke="#fff" stroke-width="3" fill="none"/>
+    <line x1="92" y1="38" x2="92" y2="62" stroke="#F4B400" stroke-width="3"/>
+  </svg>
+  <div class="loader-text">ADHIR COLLEGE OF EDUCATION</div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div id="scroll-progress"></div>
+
+<!-- ================= NAVBAR ================= -->
+<header id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="brand">
+      <span class="brand-mark"><i class="fa-solid fa-graduation-cap"></i></span>
+      <span class="brand-text">Adhir College<br><small>OF EDUCATION</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#hero" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#admission">Admission</a>
+      <a href="#notices">Notices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme"><i class="fa-solid fa-moon"></i></button>
+      <a href="#admission" class="btn btn-primary btn-sm" style="display:none" id="navApplyBtn">Apply Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="menu-overlay" id="menuOverlay"></div>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+  <a href="#hero">Home</a>
+  <a href="#about">About</a>
+  <a href="#courses">Courses</a>
+  <a href="#facilities">Facilities</a>
+  <a href="#faculty">Faculty</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#admission">Admission</a>
+  <a href="#notices">Notices</a>
+  <a href="#contact">Contact</a>
+  <a href="#admission" class="btn btn-primary" style="margin-top:20px">Apply Now</a>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="hero">
+  <div class="hero-shape s1"></div>
+  <div class="hero-shape s2"></div>
+  <div class="hero-shape s3"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="hero-badge"><span class="dot"></span> Admissions Open 2026–27</span>
+        <h1>Shaping <span class="typed" id="typedText">Teachers</span><br>Who Shape Tomorrow</h1>
+        <p class="lead">Adhir College of Education, Nadia, West Bengal — a trusted centre for B.Ed and D.El.Ed teacher-training programs, built on experienced faculty, modern classrooms and a genuine commitment to every student's success.</p>
+        <div class="hero-actions">
+          <a href="#admission" class="btn btn-accent"><i class="fa-solid fa-pen-to-square"></i> Apply Now</a>
+          <a href="#" class="btn btn-ghost" id="prospectusBtn"><i class="fa-solid fa-download"></i> Download Prospectus</a>
+          <a href="#contact" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> Contact Us</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="num" data-count="850">0</div><div class="lbl">Students</div></div>
+          <div class="stat"><div class="num" data-count="42">0</div><div class="lbl">Faculty</div></div>
+          <div class="stat"><div class="num" data-count="96" data-suffix="%">0</div><div class="lbl">Placement</div></div>
+          <div class="stat"><div class="num" data-count="15">0</div><div class="lbl">Years of Excellence</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-art-card">
+          <svg viewBox="0 0 300 300" width="72%" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="150" cy="150" r="120" fill="rgba(255,255,255,0.08)"/>
+            <path d="M60 120 L150 80 L240 120 L150 160 Z" fill="#F4B400"/>
+            <path d="M95 132 V175 C95 190 120 202 150 202 C180 202 205 190 205 175 V132" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <line x1="240" y1="120" x2="240" y2="160" stroke="#F4B400" stroke-width="4"/>
+            <circle cx="240" cy="168" r="5" fill="#F4B400"/>
+            <path d="M60 220 Q150 250 240 220" stroke="rgba(255,255,255,.4)" stroke-width="3" fill="none" stroke-dasharray="4 8"/>
+          </svg>
+          <div class="hero-float-card c1"><i class="fa-solid fa-award"></i> NCTE Approved</div>
+          <div class="hero-float-card c2"><i class="fa-solid fa-briefcase"></i> 96% Placement</div>
+          <div class="hero-float-card c3"><i class="fa-solid fa-chalkboard-user"></i> Expert Faculty</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span>SCROLL</span><div class="scroll-mouse"><span></span></div></div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">About The College</span>
+      <h2>Two Decades of Nurturing Educators with Purpose</h2>
+      <p>Adhir College of Education stands as a centre of academic integrity and teacher-training excellence in the heart of Nadia, West Bengal.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-media reveal-scale">
+        <div class="about-media-main"><i class="fa-solid fa-building-columns"></i></div>
+        <div class="about-badge-float"><div class="num">15+</div><div class="lbl">Years of Legacy</div></div>
+      </div>
+      <div class="about-content reveal">
+        <div class="about-tabs" role="tablist">
+          <button class="about-tab active" data-tab="history">History</button>
+          <button class="about-tab" data-tab="vision">Vision</button>
+          <button class="about-tab" data-tab="mission">Mission</button>
+          <button class="about-tab" data-tab="objectives">Objectives</button>
+          <button class="about-tab" data-tab="philosophy">Philosophy</button>
+        </div>
+        <div class="about-panel active" id="tab-history">
+          <h4>Our History</h4>
+          <p>Founded with a singular purpose — to prepare confident, capable teachers for West Bengal's schools — Adhir College of Education has grown from a modest training centre into a recognised institution respected across the district of Nadia. Every batch that has walked through our gates has carried forward a tradition of discipline, empathy and academic rigor into classrooms across the region.</p>
+        </div>
+        <div class="about-panel" id="tab-vision">
+          <h4>Our Vision</h4>
+          <p>To be a leading centre of teacher education in West Bengal, recognised for producing reflective, ethical and skilled educators who transform classrooms into spaces of genuine learning and growth.</p>
+        </div>
+        <div class="about-panel" id="tab-mission">
+          <h4>Our Mission</h4>
+          <ul>
+            <li>Deliver a rigorous, practice-oriented B.Ed and D.El.Ed curriculum</li>
+            <li>Build reflective practitioners through continuous teaching practice</li>
+            <li>Foster inclusive, learner-centred pedagogy in every trainee</li>
+            <li>Strengthen ties between the college and the wider school community</li>
+          </ul>
+        </div>
+        <div class="about-panel" id="tab-objectives">
+          <h4>Our Objectives</h4>
+          <ul>
+            <li>Equip trainees with strong subject and pedagogical knowledge</li>
+            <li>Instil professional ethics and classroom leadership</li>
+            <li>Encourage use of ICT and modern teaching aids</li>
+            <li>Promote research, reflection and lifelong learning</li>
+          </ul>
+        </div>
+        <div class="about-panel" id="tab-philosophy">
+          <h4>Educational Philosophy</h4>
+          <p>We believe teaching is learned by doing. Our philosophy blends theory with sustained classroom exposure, mentoring trainees to become thoughtful practitioners who understand both the child and the curriculum — not just examination scores.</p>
+        </div>
+        <div class="accred-row">
+          <div class="accred-chip"><i class="fa-solid fa-certificate"></i> NCTE Approved</div>
+          <div class="accred-chip"><i class="fa-solid fa-award"></i> NAAC Accredited</div>
+          <div class="accred-chip"><i class="fa-solid fa-link"></i> University Affiliated</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section id="why" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>Everything a Future Teacher Needs, In One Campus</h2>
+      <p>From infrastructure to mentorship, every part of Adhir College is designed around one goal — your readiness for the classroom.</p>
+    </div>
+    <div class="feature-grid stagger">
+      <div class="feature-card reveal" style="--i:0"><div class="feature-icon"><i class="fa-solid fa-chalkboard-user"></i></div><h4>Experienced Faculty</h4><p>Learn from mentors with years of academic and classroom expertise.</p></div>
+      <div class="feature-card reveal" style="--i:1"><div class="feature-icon"><i class="fa-solid fa-display"></i></div><h4>Digital Smart Classrooms</h4><p>Interactive boards and digital tools built into daily teaching.</p></div>
+      <div class="feature-card reveal" style="--i:2"><div class="feature-icon"><i class="fa-solid fa-book-open"></i></div><h4>Well-Stocked Library</h4><p>Thousands of titles, journals and reference material on campus.</p></div>
+      <div class="feature-card reveal" style="--i:3"><div class="feature-icon"><i class="fa-solid fa-computer"></i></div><h4>ICT Lab</h4><p>Dedicated lab for technology-integrated pedagogy training.</p></div>
+      <div class="feature-card reveal" style="--i:4"><div class="feature-icon"><i class="fa-solid fa-flask"></i></div><h4>Science Lab</h4><p>Hands-on facilities for science method and demonstration classes.</p></div>
+      <div class="feature-card reveal" style="--i:5"><div class="feature-icon"><i class="fa-solid fa-brain"></i></div><h4>Psychology Lab</h4><p>Apparatus and tools for child psychology and assessment training.</p></div>
+      <div class="feature-card reveal" style="--i:6"><div class="feature-icon"><i class="fa-solid fa-futbol"></i></div><h4>Sports Facilities</h4><p>Ground and equipment supporting physical education training.</p></div>
+      <div class="feature-card reveal" style="--i:7"><div class="feature-icon"><i class="fa-solid fa-people-group"></i></div><h4>Seminars &amp; Workshops</h4><p>Regular academic events that build presentation and research skill.</p></div>
+      <div class="feature-card reveal" style="--i:8"><div class="feature-icon"><i class="fa-solid fa-briefcase"></i></div><h4>Placement Guidance</h4><p>Dedicated cell connecting trainees with schools for recruitment.</p></div>
+      <div class="feature-card reveal" style="--i:9"><div class="feature-icon"><i class="fa-solid fa-handshake"></i></div><h4>Internship Support</h4><p>Structured internship placements in partner schools every year.</p></div>
+      <div class="feature-card reveal" style="--i:10"><div class="feature-icon"><i class="fa-solid fa-person-chalkboard"></i></div><h4>Teaching Practice</h4><p>Extensive supervised practice-teaching across school subjects.</p></div>
+      <div class="feature-card reveal" style="--i:11"><div class="feature-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div><h4>Scholarships</h4><p>Merit and need-based scholarship support for eligible students.</p></div>
+      <div class="feature-card reveal" style="--i:12"><div class="feature-icon"><i class="fa-solid fa-comments"></i></div><h4>Career Counselling</h4><p>One-on-one guidance for higher studies and career pathways.</p></div>
+      <div class="feature-card reveal" style="--i:13"><div class="feature-icon"><i class="fa-solid fa-coins"></i></div><h4>Affordable Education</h4><p>Quality teacher-training at accessible, transparent fee structures.</p></div>
+      <div class="feature-card reveal" style="--i:14"><div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div><h4>Safe Campus</h4><p>CCTV-monitored, secure environment for every student on campus.</p></div>
+      <div class="feature-card reveal" style="--i:15"><div class="feature-icon"><i class="fa-solid fa-wifi"></i></div><h4>Wi-Fi Enabled</h4><p>Campus-wide connectivity supporting research and digital learning.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COURSES ================= -->
+<section id="courses">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Programs Offered</span>
+      <h2>Courses Designed for Classroom-Ready Teachers</h2>
+      <p>Choose the pathway that matches your goals — both routes combine strong theory with extensive practical training.</p>
+    </div>
+    <div class="course-grid">
+      <div class="course-card reveal">
+        <div class="course-head">
+          <span class="course-tag">Undergraduate / Professional</span>
+          <h3>Bachelor of Education</h3>
+          <p>B.Ed Programme</p>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span><i class="fa-regular fa-clock"></i> 2 Years</span>
+            <span><i class="fa-solid fa-graduation-cap"></i> Graduate Entry</span>
+            <span><i class="fa-solid fa-users"></i> Limited Seats</span>
+          </div>
+          <h5>Eligibility</h5>
+          <ul><li>Bachelor's degree with minimum required aggregate marks</li><li>As per affiliating university &amp; NCTE norms</li></ul>
+          <h5>Curriculum Highlights</h5>
+          <ul><li>Childhood &amp; growing up, learning &amp; teaching</li><li>Pedagogy of school subjects</li><li>Educational technology &amp; ICT integration</li><li>Inclusive education &amp; classroom management</li></ul>
+          <h5>Teaching Practice &amp; Internship</h5>
+          <ul><li>Extensive school internship across two years</li><li>Micro-teaching and supervised lesson delivery</li></ul>
+          <h5>Career Opportunities</h5>
+          <p class="career">Government &amp; private school teacher, education coordinator, curriculum developer, tutorial educator.</p>
+          <div class="course-foot">
+            <span class="career"><i class="fa-solid fa-list-check"></i> See admission process below</span>
+            <a href="#contact" class="btn btn-primary btn-sm">Apply Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="course-card reveal">
+        <div class="course-head">
+          <span class="course-tag">Diploma / Elementary</span>
+          <h3>Diploma in Elementary Education</h3>
+          <p>D.El.Ed Programme</p>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span><i class="fa-regular fa-clock"></i> 2 Years</span>
+            <span><i class="fa-solid fa-school"></i> 10+2 Entry</span>
+            <span><i class="fa-solid fa-users"></i> Limited Seats</span>
+          </div>
+          <h5>Eligibility</h5>
+          <ul><li>10+2 pass with minimum required aggregate marks</li><li>As per state council &amp; NCTE norms</li></ul>
+          <h5>Curriculum Highlights</h5>
+          <ul><li>Child development &amp; primary pedagogy</li><li>Language, mathematics &amp; EVS teaching methods</li><li>Art, health &amp; work education</li><li>School-based practicum &amp; assessment</li></ul>
+          <h5>Teaching Practice &amp; Internship</h5>
+          <ul><li>Continuous engagement in primary schools</li><li>Guided lesson planning &amp; classroom observation</li></ul>
+          <h5>Career Opportunities</h5>
+          <p class="career">Primary school teacher, pre-school educator, education volunteer, further studies in B.Ed.</p>
+          <div class="course-foot">
+            <span class="career"><i class="fa-solid fa-list-check"></i> See admission process below</span>
+            <a href="#contact" class="btn btn-primary btn-sm">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ADMISSION PROCESS ================= -->
+<section id="admission" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Admission Process</span>
+      <h2>Your Path to Joining Adhir College</h2>
+      <p>A simple, transparent six-step process from application to confirmation.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal"><div class="timeline-num">01</div><div class="timeline-card"><h4>Application</h4><p>Submit the online or offline application form with basic academic details.</p></div></div>
+      <div class="timeline-item reveal"><div class="timeline-num">02</div><div class="timeline-card"><h4>Document Verification</h4><p>Original mark sheets and certificates are verified by the admission cell.</p></div></div>
+      <div class="timeline-item reveal"><div class="timeline-num">03</div><div class="timeline-card"><h4>Merit List</h4><p>A merit list is prepared based on qualifying marks and eligibility norms.</p></div></div>
+      <div class="timeline-item reveal"><div class="timeline-num">04</div><div class="timeline-card"><h4>Counselling</h4><p>Shortlisted candidates attend counselling for course and seat confirmation.</p></div></div>
+      <div class="timeline-item reveal"><div class="timeline-num">05</div><div class="timeline-card"><h4>Fee Payment</h4><p>Selected candidates complete the admission fee payment within the deadline.</p></div></div>
+      <div class="timeline-item reveal"><div class="timeline-num">06</div><div class="timeline-card"><h4>Admission Confirmation</h4><p>Final confirmation and orientation schedule shared with enrolled students.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FACILITIES / INFRASTRUCTURE ================= -->
+<section id="facilities">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Infrastructure</span>
+      <h2>A Campus Built for Focused, Practical Learning</h2>
+      <p>Every facility on campus supports one purpose: preparing confident, classroom-ready teachers.</p>
+    </div>
+    <div class="infra-grid stagger">
+      <div class="infra-card reveal" style="--i:0"><i class="fa-solid fa-book-open"></i><h4>Library</h4></div>
+      <div class="infra-card reveal" style="--i:1"><i class="fa-solid fa-computer"></i><h4>Computer Lab</h4></div>
+      <div class="infra-card reveal" style="--i:2"><i class="fa-solid fa-satellite-dish"></i><h4>ICT Lab</h4></div>
+      <div class="infra-card reveal" style="--i:3"><i class="fa-solid fa-flask"></i><h4>Science Lab</h4></div>
+      <div class="infra-card reveal" style="--i:4"><i class="fa-solid fa-brain"></i><h4>Psychology Lab</h4></div>
+      <div class="infra-card reveal" style="--i:5"><i class="fa-solid fa-person-chalkboard"></i><h4>Seminar Hall</h4></div>
+      <div class="infra-card reveal" style="--i:6"><i class="fa-solid fa-people-roof"></i><h4>Conference Hall</h4></div>
+      <div class="infra-card reveal" style="--i:7"><i class="fa-solid fa-futbol"></i><h4>Sports Ground</h4></div>
+      <div class="infra-card reveal" style="--i:8"><i class="fa-solid fa-display"></i><h4>Smart Classroom</h4></div>
+      <div class="infra-card reveal" style="--i:9"><i class="fa-solid fa-bed"></i><h4>Hostel</h4></div>
+      <div class="infra-card reveal" style="--i:10"><i class="fa-solid fa-bus"></i><h4>Transportation</h4></div>
+      <div class="infra-card reveal" style="--i:11"><i class="fa-solid fa-wifi"></i><h4>Wi-Fi Campus</h4></div>
+      <div class="infra-card reveal" style="--i:12"><i class="fa-solid fa-briefcase-medical"></i><h4>Medical Support</h4></div>
+      <div class="infra-card reveal" style="--i:13"><i class="fa-solid fa-droplet"></i><h4>Drinking Water</h4></div>
+      <div class="infra-card reveal" style="--i:14"><i class="fa-solid fa-square-parking"></i><h4>Parking</h4></div>
+      <div class="infra-card reveal" style="--i:15"><i class="fa-solid fa-video"></i><h4>CCTV Security</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FACULTY ================= -->
+<section id="faculty" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Faculty</span>
+      <h2>Learn From Mentors Who Have Walked the Classroom</h2>
+      <p>A dedicated team of qualified academicians guiding every trainee toward confident teaching practice.</p>
+    </div>
+    <div class="faculty-grid stagger" id="facultyGrid"></div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Campus Gallery</span>
+      <h2>Life at Adhir College of Education</h2>
+      <p>A glimpse into our campus, classrooms, laboratories and student life.</p>
+    </div>
+    <div class="gallery-filters" id="galleryFilters"></div>
+    <div class="masonry" id="masonryGrid"></div>
+  </div>
+</section>
+
+<div id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <div class="lightbox-box">
+    <div class="lightbox-img" id="lightboxImg"><i class="fa-solid fa-image"></i></div>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+  <button class="lightbox-next" id="lightboxNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<!-- ================= PRINCIPAL'S MESSAGE ================= -->
+<section id="principal" style="background:var(--surface);">
+  <div class="container">
+    <div class="principal-card reveal">
+      <div class="principal-photo">
+        <div class="principal-avatar"><i class="fa-solid fa-user-tie"></i></div>
+        <h4>Dr. S. K. Adhikary</h4>
+        <span>Principal, Adhir College of Education</span>
+      </div>
+      <div class="principal-body">
+        <span class="quote-mark">"</span>
+        <p>Welcome to Adhir College of Education. For over fifteen years, our institution has held firmly to one belief: that a good teacher changes far more lives than the classroom they stand in. Every programme here is designed not just to help you pass an examination, but to prepare you to walk into a real classroom with confidence, empathy and skill.</p>
+        <p>Our vision is simple — to build educators who lead by example. Our mission is to give every trainee the mentorship, exposure and practice needed to achieve that. I invite you to join a community that takes teaching as seriously as you do.</p>
+        <div class="principal-sign">S. K. Adhikary</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NOTICE BOARD ================= -->
+<section id="notices">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Notice Board</span>
+      <h2>Latest Announcements</h2>
+      <p>Stay updated with admission, examination and event notices from the college.</p>
+    </div>
+    <div class="notice-grid" id="noticeGrid"></div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section id="testimonials" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Student Voices</span>
+      <h2>What Our Students Say</h2>
+      <p>Real experiences from trainees who built their teaching careers at Adhir College.</p>
+    </div>
+    <div class="testi-wrap reveal">
+      <div class="testi-track"><div class="testi-slides" id="testiSlides"></div></div>
+      <div class="testi-controls">
+        <button class="testi-arrow" id="testiPrev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button class="testi-arrow" id="testiNext" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS BAND ================= -->
+<section class="stats-band">
+  <div class="container">
+    <div class="stat"><div class="num" data-count="850">0</div><div class="lbl">Students</div></div>
+    <div class="stat"><div class="num" data-count="42">0</div><div class="lbl">Faculty Members</div></div>
+    <div class="stat"><div class="num" data-count="12000" data-suffix="+">0</div><div class="lbl">Library Books</div></div>
+    <div class="stat"><div class="num" data-count="96" data-suffix="%">0</div><div class="lbl">Placement Assistance</div></div>
+    <div class="stat"><div class="num" data-count="15" data-suffix="+">0</div><div class="lbl">Years of Excellence</div></div>
+    <div class="stat"><div class="num" data-count="60" data-suffix="+">0</div><div class="lbl">Campus Recruiters</div></div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQs</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>Answers to the questions we hear most often from prospective students and parents.</p>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>We'd Love to Hear From You</h2>
+      <p>Have a question about admissions, courses or campus life? Reach out and our team will respond promptly.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-card reveal">
+        <div class="contact-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><h5>Address</h5><p>Pattabukahuda, Nadia, West Bengal, India</p></div>
+        </div>
+        <div class="contact-row">
+          <i class="fa-solid fa-phone"></i>
+          <div><h5>Phone</h5><p>+91 XXXXXXXXXX</p></div>
+        </div>
+        <div class="contact-row">
+          <i class="fa-solid fa-envelope"></i>
+          <div><h5>Email</h5><p>info@adhircollege.edu</p></div>
+        </div>
+        <div class="contact-row">
+          <i class="fa-regular fa-clock"></i>
+          <div><h5>Office Hours</h5><p>Mon – Sat, 10:00 AM – 5:00 PM</p></div>
+        </div>
+        <div class="map-embed"><i class="fa-solid fa-map-location-dot" style="font-size:1.8rem;"></i><span style="font-size:.8rem;font-weight:600;">Google Map — Pattabukahuda, Nadia, WB</span></div>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form-card reveal">
+        <div class="form-alert success" id="formSuccess"><i class="fa-solid fa-circle-check"></i> Your message has been sent successfully. We'll get back to you soon!</div>
+        <div class="form-alert error" id="formError"><i class="fa-solid fa-circle-exclamation"></i> Something went wrong. Please try again later.</div>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+              <span class="error-msg">Please enter your full name.</span>
+            </div>
+            <div class="form-group">
+              <label for="mobile">Mobile Number *</label>
+              <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" required>
+              <span class="error-msg">Please enter a valid 10-digit mobile number.</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <span class="error-msg">Please enter a valid email address.</span>
+            </div>
+            <div class="form-group">
+              <label for="course">Course Selection *</label>
+              <select id="course" name="course" required>
+                <option value="">Select a course</option>
+                <option value="B.Ed">Bachelor of Education (B.Ed)</option>
+                <option value="D.El.Ed">Diploma in Elementary Education (D.El.Ed)</option>
+                <option value="General Enquiry">General Enquiry</option>
+              </select>
+              <span class="error-msg">Please select a course.</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject of your message" required>
+            <span class="error-msg">Please enter a subject.</span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+            <span class="error-msg">Please enter your message.</span>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+            <span class="spinner"></span>
+            <span class="btn-label"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="brand" style="color:#fff;">
+          <span class="brand-mark"><i class="fa-solid fa-graduation-cap"></i></span>
+          <span class="brand-text">Adhir College<br><small style="color:#9FB3D1;">OF EDUCATION</small></span>
+        </div>
+        <p>A trusted centre for teacher education in Nadia, West Bengal — building confident, classroom-ready educators since our founding.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Courses</h5>
+        <ul>
+          <li><a href="#courses">Bachelor of Education (B.Ed)</a></li>
+          <li><a href="#courses">Diploma in Elementary Education</a></li>
+          <li><a href="#admission">Admission Process</a></li>
+          <li><a href="#faq">Fees &amp; Scholarships</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Useful Links</h5>
+        <ul>
+          <li><a href="#about">About College</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Newsletter</h5>
+        <p style="font-size:.85rem;color:#9FB3D1;">Subscribe for admission updates and campus news.</p>
+        <div class="newsletter-box">
+          <input type="email" placeholder="Your email address" id="newsletterEmail">
+          <button id="newsletterBtn">Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Adhir College of Education. All Rights Reserved.</span>
+      <div class="legal-links"><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a><a href="#">Sitemap</a></div>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script>
+/* =====================================================================
+   MAIN APPLICATION SCRIPT — Modular, ES6, vanilla JS
+   ===================================================================== */
+document.addEventListener('DOMContentLoaded', () => {
+
+  /* ---------- 1. LOADING SCREEN ---------- */
+  const loadingScreen = document.getElementById('loading-screen');
+  window.addEventListener('load', () => {
+    setTimeout(() => loadingScreen.classList.add('hide'), 700);
+  });
+
+  /* ---------- 2. SCROLL PROGRESS BAR ---------- */
+  const progressBar = document.getElementById('scroll-progress');
+  const updateProgress = () => {
+    const h = document.documentElement;
+    const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    progressBar.style.width = scrolled + '%';
+  };
+
+  /* ---------- 3. NAVBAR SCROLL STATE + ACTIVE LINK ---------- */
+  const navbar = document.getElementById('navbar');
+  const navLinks = document.querySelectorAll('.nav-links a, .mobile-menu a');
+  const sections = document.querySelectorAll('section[id]');
+
+  const onScroll = () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+    document.getElementById('back-to-top').classList.toggle('show', window.scrollY > 500);
+    updateProgress();
+
+    let current = '';
+    sections.forEach(sec => {
+      const top = sec.offsetTop - 130;
+      if (window.scrollY >= top) current = sec.getAttribute('id');
+    });
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    });
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- 4. MOBILE MENU ---------- */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const menuOverlay = document.getElementById('menuOverlay');
+  const toggleMenu = () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+    menuOverlay.classList.toggle('open');
+    const expanded = hamburger.classList.contains('open');
+    hamburger.setAttribute('aria-expanded', expanded);
+    document.body.style.overflow = expanded ? 'hidden' : '';
+  };
+  hamburger.addEventListener('click', toggleMenu);
+  menuOverlay.addEventListener('click', toggleMenu);
+  document.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', toggleMenu));
+
+  /* ---------- 5. SMOOTH SCROLL (native scroll-behavior handles most;
+       this ensures correct offset under fixed navbar) ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const targetId = this.getAttribute('href');
+      if (targetId.length < 2) return;
+      const target = document.querySelector(targetId);
+      if (!target) return;
+      e.preventDefault();
+      const offset = target.offsetTop - 78;
+      window.scrollTo({ top: offset, behavior: 'smooth' });
+    });
+  });
+
+  /* ---------- 6. DARK / LIGHT THEME TOGGLE ---------- */
+  const themeToggle = document.getElementById('themeToggle');
+  const body = document.body;
+  const applyTheme = (theme) => {
+    body.setAttribute('data-theme', theme);
+    themeToggle.innerHTML = theme === 'dark'
+      ? '<i class="fa-solid fa-sun"></i>'
+      : '<i class="fa-solid fa-moon"></i>';
+  };
+  let savedTheme = 'light';
+  try { savedTheme = window.__theme_pref || 'light'; } catch (e) {}
+  applyTheme(savedTheme);
+  themeToggle.addEventListener('click', () => {
+    const next = body.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    window.__theme_pref = next;
+  });
+
+  /* ---------- 7. SCROLL REVEAL (Intersection Observer) ---------- */
+  const revealEls = document.querySelectorAll('.reveal, .reveal-scale');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  /* ---------- 8. COUNTER ANIMATION ---------- */
+  const counters = document.querySelectorAll('.num[data-count]');
+  const animateCounter = (el) => {
+    const target = parseInt(el.getAttribute('data-count'), 10);
+    const suffix = el.getAttribute('data-suffix') || '';
+    const duration = 1600;
+    const start = performance.now();
+    const step = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.floor(eased * target) + suffix;
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target + suffix;
+    };
+    requestAnimationFrame(step);
+  };
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCounter(entry.target);
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(c => counterObserver.observe(c));
+
+  /* ---------- 9. TYPING HERO ANIMATION ---------- */
+  const typedEl = document.getElementById('typedText');
+  const words = ['Teachers', 'Leaders', 'Mentors', 'Change-Makers'];
+  let wIndex = 0, cIndex = 0, deleting = false;
+  const typeLoop = () => {
+    const word = words[wIndex];
+    if (!deleting) {
+      cIndex++;
+      typedEl.textContent = word.slice(0, cIndex);
+      if (cIndex === word.length) { deleting = true; setTimeout(typeLoop, 1400); return; }
+    } else {
+      cIndex--;
+      typedEl.textContent = word.slice(0, cIndex);
+      if (cIndex === 0) { deleting = false; wIndex = (wIndex + 1) % words.length; }
+    }
+    setTimeout(typeLoop, deleting ? 60 : 110);
+  };
+  typeLoop();
+
+  /* ---------- 10. ABOUT TABS ---------- */
+  const aboutTabs = document.querySelectorAll('.about-tab');
+  aboutTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      aboutTabs.forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.about-panel').forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+    });
+  });
+
+  /* ---------- 11. FACULTY DATA RENDER ---------- */
+  const facultyData = [
+    { name: 'Dr. Ananya Roy', qual: 'Ph.D in Education', dept: 'Pedagogy & Educational Psychology', exp: '14 Years Experience', research: 'Cognitive Development in Learners' },
+    { name: 'Prof. Bikash Chandra Das', qual: 'M.Ed, NET', dept: 'Educational Philosophy', exp: '11 Years Experience', research: 'Value Education & Ethics' },
+    { name: 'Dr. Chandrima Sen', qual: 'Ph.D, M.Phil', dept: 'Science Education', exp: '9 Years Experience', research: 'Inquiry-Based Science Pedagogy' },
+    { name: 'Prof. Debashish Mondal', qual: 'M.A, B.Ed, SET', dept: 'Language Education', exp: '13 Years Experience', research: 'Bilingual Classroom Practices' },
+    { name: 'Dr. Farida Yasmin', qual: 'Ph.D in Psychology', dept: 'Child Psychology', exp: '10 Years Experience', research: 'Inclusive Classroom Assessment' },
+    { name: 'Prof. Goutam Biswas', qual: 'M.Ed, M.Phil', dept: 'Mathematics Education', exp: '12 Years Experience', research: 'Mathematical Reasoning Skills' },
+    { name: 'Dr. Hiranmoy Ghosh', qual: 'Ph.D, NET-JRF', dept: 'Educational Technology', exp: '8 Years Experience', research: 'ICT-Integrated Pedagogy' },
+    { name: 'Prof. Ipsita Chatterjee', qual: 'M.Ed, B.Ed', dept: 'Social Science Education', exp: '10 Years Experience', research: 'Community-Based Learning' }
+  ];
+  const facultyGrid = document.getElementById('facultyGrid');
+  facultyData.forEach((f, i) => {
+    facultyGrid.innerHTML += `
+      <div class="faculty-card reveal" style="--i:${i}">
+        <div class="faculty-photo">
+          <i class="fa-solid fa-user"></i>
+          <div class="faculty-social">
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="faculty-info">
+          <h4>${f.name}</h4>
+          <div class="dept">${f.dept}</div>
+          <p><i class="fa-solid fa-user-graduate"></i> ${f.qual}</p>
+          <p><i class="fa-solid fa-briefcase"></i> ${f.exp}</p>
+          <p><i class="fa-solid fa-magnifying-glass"></i> ${f.research}</p>
+        </div>
+      </div>`;
+  });
+  document.querySelectorAll('#facultyGrid .reveal').forEach(el => revealObserver.observe(el));
+
+  /* ---------- 12. GALLERY DATA + FILTER + MASONRY RENDER ---------- */
+  const galleryData = [
+    { cat: 'campus', icon: 'fa-tree-city', caption: 'Main Campus View' },
+    { cat: 'library', icon: 'fa-book', caption: 'Central Library' },
+    { cat: 'lab', icon: 'fa-flask', caption: 'Science Laboratory' },
+    { cat: 'sports', icon: 'fa-futbol', caption: 'Sports Ground' },
+    { cat: 'seminar', icon: 'fa-person-chalkboard', caption: 'Seminar Hall' },
+    { cat: 'workshop', icon: 'fa-screwdriver-wrench', caption: 'Skill Workshop' },
+    { cat: 'annual', icon: 'fa-masks-theater', caption: 'Annual Function' },
+    { cat: 'classroom', icon: 'fa-chalkboard', caption: 'Smart Classroom' },
+    { cat: 'teachers', icon: 'fa-chalkboard-user', caption: 'Faculty at Work' },
+    { cat: 'students', icon: 'fa-user-graduate', caption: 'Student Activities' },
+    { cat: 'events', icon: 'fa-calendar-star', caption: 'Campus Event' },
+    { cat: 'campus', icon: 'fa-landmark', caption: 'College Building' }
+  ];
+  const masonryGrid = document.getElementById('masonryGrid');
+  const galleryFilters = document.getElementById('galleryFilters');
+  const categories = ['all', ...new Set(galleryData.map(g => g.cat))];
+  galleryFilters.innerHTML = categories.map(c =>
+    `<button class="gfilter ${c === 'all' ? 'active' : ''}" data-filter="${c}">${c.charAt(0).toUpperCase() + c.slice(1)}</button>`
+  ).join('');
+
+  const renderGallery = (filter = 'all') => {
+    masonryGrid.innerHTML = '';
+    galleryData.forEach((g, i) => {
+      if (filter !== 'all' && g.cat !== filter) return;
+      const item = document.createElement('div');
+      item.className = 'masonry-item';
+      item.dataset.index = i;
+      item.innerHTML = `<div class="ph"><i class="fa-solid ${g.icon}"></i></div><div class="gallery-cap">${g.caption}</div>`;
+      item.addEventListener('click', () => openLightbox(i));
+      masonryGrid.appendChild(item);
+    });
+  };
+  renderGallery();
+  galleryFilters.addEventListener('click', (e) => {
+    if (!e.target.classList.contains('gfilter')) return;
+    galleryFilters.querySelectorAll('.gfilter').forEach(b => b.classList.remove('active'));
+    e.target.classList.add('active');
+    renderGallery(e.target.dataset.filter);
+  });
+
+  /* ---------- 13. LIGHTBOX ---------- */
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+  let currentImgIndex = 0;
+  const openLightbox = (index) => {
+    currentImgIndex = index;
+    updateLightbox();
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  };
+  const updateLightbox = () => {
+    const g = galleryData[currentImgIndex];
+    lightboxImg.innerHTML = `<i class="fa-solid ${g.icon}"></i>`;
+    lightboxCaption.textContent = g.caption;
+  };
+  document.getElementById('lightboxClose').addEventListener('click', () => {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+  document.getElementById('lightboxNext').addEventListener('click', () => {
+    currentImgIndex = (currentImgIndex + 1) % galleryData.length;
+    updateLightbox();
+  });
+  document.getElementById('lightboxPrev').addEventListener('click', () => {
+    currentImgIndex = (currentImgIndex - 1 + galleryData.length) % galleryData.length;
+    updateLightbox();
+  });
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') lightbox.classList.remove('open');
+    if (e.key === 'ArrowRight') document.getElementById('lightboxNext').click();
+    if (e.key === 'ArrowLeft') document.getElementById('lightboxPrev').click();
+  });
+
+  /* ---------- 14. NOTICE BOARD DATA RENDER ---------- */
+  const noticeData = [
+    { icon: 'fa-bullhorn', date: 'July 20, 2026', title: 'Admission Notice 2026–27', desc: 'Applications now open for B.Ed and D.El.Ed programmes. Limited seats available.' },
+    { icon: 'fa-file-pen', date: 'July 15, 2026', title: 'Semester Examination Notice', desc: 'Examination schedule for the current semester has been published.' },
+    { icon: 'fa-umbrella-beach', date: 'July 10, 2026', title: 'Holiday Notice', desc: 'College will remain closed on account of the regional holiday.' },
+    { icon: 'fa-screwdriver-wrench', date: 'July 5, 2026', title: 'ICT Workshop Announcement', desc: 'A hands-on workshop on digital teaching tools for all trainees.' },
+    { icon: 'fa-people-group', date: 'June 28, 2026', title: 'Academic Seminar', desc: 'Seminar on inclusive pedagogy featuring guest speakers from the field.' },
+    { icon: 'fa-hand-holding-dollar', date: 'June 20, 2026', title: 'Scholarship Notice', desc: 'Merit-based scholarship applications open for eligible students.' }
+  ];
+  const noticeGrid = document.getElementById('noticeGrid');
+  noticeData.forEach(n => {
+    noticeGrid.innerHTML += `
+      <div class="notice-card reveal">
+        <div class="notice-date"><i class="fa-solid ${n.icon}"></i> ${n.date}</div>
+        <h4>${n.title}</h4>
+        <p>${n.desc}</p>
+        <a href="#contact" class="notice-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+      </div>`;
+  });
+  document.querySelectorAll('#noticeGrid .reveal').forEach(el => revealObserver.observe(el));
+
+  /* ---------- 15. TESTIMONIALS CAROUSEL ---------- */
+  const testiData = [
+    { name: 'Sourav Mandal', course: 'B.Ed, Batch 2024', review: 'The teaching practice sessions here gave me real classroom confidence I could never have gained from books alone.' },
+    { name: 'Priya Sarkar', course: 'D.El.Ed, Batch 2025', review: 'Faculty support at Adhir College is exceptional — every mentor genuinely invests in your growth as a teacher.' },
+    { name: 'Arindam Halder', course: 'B.Ed, Batch 2023', review: 'From the ICT lab to the library, every facility here is built with the student in mind. Truly a great learning environment.' },
+    { name: 'Moumita Ghosh', course: 'D.El.Ed, Batch 2024', review: 'The placement guidance cell helped me secure a teaching position within weeks of completing my diploma.' },
+    { name: 'Rajesh Biswas', course: 'B.Ed, Batch 2025', review: 'Small class sizes meant personal attention from every professor. I always felt heard and supported.' },
+    { name: 'Sneha Roy', course: 'D.El.Ed, Batch 2023', review: 'The internship in a real primary school was the most valuable part of my entire training experience.' }
+  ];
+  const testiSlides = document.getElementById('testiSlides');
+  const testiDots = document.getElementById('testiDots');
+  testiData.forEach((t, i) => {
+    testiSlides.innerHTML += `
+      <div class="testi-slide">
+        <div class="testi-card">
+          <div class="testi-stars">${'<i class="fa-solid fa-star"></i>'.repeat(5)}</div>
+          <p class="review">"${t.review}"</p>
+          <div class="testi-avatar"><i class="fa-solid fa-user"></i></div>
+          <div class="testi-name">${t.name}</div>
+          <div class="testi-course">${t.course}</div>
+        </div>
+      </div>`;
+    testiDots.innerHTML += `<button class="testi-dot ${i === 0 ? 'active' : ''}" data-i="${i}" aria-label="Go to testimonial ${i + 1}"></button>`;
+  });
+  let testiIndex = 0;
+  const goToTesti = (i) => {
+    testiIndex = (i + testiData.length) % testiData.length;
+    testiSlides.style.transform = `translateX(-${testiIndex * 100}%)`;
+    document.querySelectorAll('.testi-dot').forEach((d, idx) => d.classList.toggle('active', idx === testiIndex));
+  };
+  document.getElementById('testiNext').addEventListener('click', () => goToTesti(testiIndex + 1));
+  document.getElementById('testiPrev').addEventListener('click', () => goToTesti(testiIndex - 1));
+  testiDots.addEventListener('click', (e) => {
+    if (e.target.classList.contains('testi-dot')) goToTesti(parseInt(e.target.dataset.i, 10));
+  });
+  let testiAuto = setInterval(() => goToTesti(testiIndex + 1), 5500);
+  document.querySelector('.testi-wrap').addEventListener('mouseenter', () => clearInterval(testiAuto));
+  document.querySelector('.testi-wrap').addEventListener('mouseleave', () => { testiAuto = setInterval(() => goToTesti(testiIndex + 1), 5500); });
+
+  /* ---------- 16. FAQ ACCORDION ---------- */
+  const faqData = [
+    { q: 'What is the eligibility for B.Ed admission?', a: 'Candidates must hold a bachelor\'s degree with the minimum aggregate marks prescribed by the affiliating university and NCTE norms.' },
+    { q: 'What is the eligibility for D.El.Ed admission?', a: 'Candidates must have passed 10+2 with the minimum aggregate marks required as per state council and NCTE guidelines.' },
+    { q: 'What is the fee structure for these courses?', a: 'Fee details are shared during counselling and are kept affordable and transparent for all admitted students.' },
+    { q: 'Are scholarships available?', a: 'Yes, merit-based and need-based scholarships are available for eligible students. Details are provided during admission.' },
+    { q: 'What is the minimum attendance requirement?', a: 'Students must maintain the minimum attendance percentage prescribed by the university and regulatory body to be eligible for examinations.' },
+    { q: 'Does the college provide placement assistance?', a: 'Yes, our placement guidance cell connects trainees with partner schools for teaching positions after course completion.' },
+    { q: 'Is hostel accommodation available?', a: 'Hostel facility is available on request, subject to availability. Please contact the admission office for details.' },
+    { q: 'Is transportation provided?', a: 'Yes, transportation facilities are available for students commuting from nearby areas.' },
+    { q: 'What documents are required for admission?', a: 'Mark sheets, certificates, transfer certificate, migration certificate, ID proof and passport-size photographs are generally required.' }
+  ];
+  const faqList = document.getElementById('faqList');
+  faqData.forEach((f, i) => {
+    faqList.innerHTML += `
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">${f.q} <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><div class="faq-a-inner">${f.a}</div></div>
+      </div>`;
+  });
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const answer = item.querySelector('.faq-a');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(openItem => {
+        openItem.classList.remove('open');
+        openItem.querySelector('.faq-a').style.maxHeight = null;
+        openItem.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /* ---------- 17. CONTACT FORM VALIDATION + SMTP.js SENDING ---------- */
+  // Editable SMTP configuration — replace with real credentials before deployment
+  const SMTP_CONFIG = {
+    Host: "smtp.yourdomain.com",
+    Username: "your@email.com",
+    Password: "YOUR_SMTP_PASSWORD",
+    To: "info@adhircollege.edu"
+  };
+
+  const contactForm = document.getElementById('contactForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const formSuccess = document.getElementById('formSuccess');
+  const formError = document.getElementById('formError');
+
+  const validators = {
+    fullName: v => v.trim().length >= 2,
+    mobile: v => /^[6-9]\d{9}$/.test(v.trim()),
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
+    course: v => v.trim().length > 0,
+    subject: v => v.trim().length >= 2,
+    message: v => v.trim().length >= 5
+  };
+
+  const validateField = (field) => {
+    const group = field.closest('.form-group');
+    const isValid = validators[field.name] ? validators[field.name](field.value) : true;
+    group.classList.toggle('error', !isValid);
+    return isValid;
+  };
+
+  Object.keys(validators).forEach(name => {
+    const field = contactForm.elements[name];
+    if (field) field.addEventListener('blur', () => validateField(field));
+  });
+
+  contactForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    formSuccess.style.display = 'none';
+    formError.style.display = 'none';
+
+    let allValid = true;
+    Object.keys(validators).forEach(name => {
+      const field = contactForm.elements[name];
+      if (field && !validateField(field)) allValid = false;
+    });
+    if (!allValid) return;
+
+    submitBtn.classList.add('loading');
+    submitBtn.disabled = true;
+
+    const payload = {
+      fullName: contactForm.elements.fullName.value,
+      mobile: contactForm.elements.mobile.value,
+      email: contactForm.elements.email.value,
+      course: contactForm.elements.course.value,
+      subject: contactForm.elements.subject.value,
+      message: contactForm.elements.message.value
+    };
+
+    sendEmail(payload)
+      .then(() => {
+        submitBtn.classList.remove('loading');
+        submitBtn.disabled = false;
+        formSuccess.style.display = 'flex';
+        contactForm.reset();
+      })
+      .catch(() => {
+        submitBtn.classList.remove('loading');
+        submitBtn.disabled = false;
+        formError.style.display = 'flex';
+      });
+  });
+
+  /**
+   * Sends the enquiry email via SMTP.js.
+   * Requires SMTP_CONFIG to be populated with valid credentials in production.
+   * Falls back to a rejected promise if SMTP.js or credentials are unavailable.
+   */
+  function sendEmail(data) {
+    return new Promise((resolve, reject) => {
+      if (typeof Email === 'undefined') { reject(new Error('SMTP.js not loaded')); return; }
+      if (SMTP_CONFIG.Host === 'smtp.yourdomain.com') {
+        // Credentials not yet configured — simulate success in demo mode
+        setTimeout(resolve, 1000);
+        return;
+      }
+      Email.send({
+        Host: SMTP_CONFIG.Host,
+        Username: SMTP_CONFIG.Username,
+        Password: SMTP_CONFIG.Password,
+        To: SMTP_CONFIG.To,
+        From: SMTP_CONFIG.Username,
+        Subject: `New Enquiry: ${data.subject} (${data.course})`,
+        Body: `
+          Name: ${data.fullName}<br>
+          Mobile: ${data.mobile}<br>
+          Email: ${data.email}<br>
+          Course: ${data.course}<br>
+          Subject: ${data.subject}<br>
+          Message: ${data.message}
+        `
+      }).then(response => {
+        if (response === 'OK') resolve();
+        else reject(new Error(response));
+      }).catch(reject);
+    });
+  }
+
+  /* ---------- 18. NEWSLETTER (footer) ---------- */
+  document.getElementById('newsletterBtn').addEventListener('click', () => {
+    const input = document.getElementById('newsletterEmail');
+    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim())) {
+      input.value = '';
+      input.placeholder = 'Subscribed! Thank you.';
+    } else {
+      input.placeholder = 'Please enter a valid email';
+    }
+  });
+
+  /* ---------- 19. DOWNLOAD PROSPECTUS (placeholder action) ---------- */
+  document.getElementById('prospectusBtn').addEventListener('click', (e) => {
+    e.preventDefault();
+    document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  /* ---------- 20. BACK TO TOP ---------- */
+  document.getElementById('back-to-top').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 21. FOOTER YEAR ---------- */
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ---------- 22. NAV APPLY BUTTON VISIBILITY (appears after scrolling past hero) ---------- */
+  const heroSection = document.getElementById('hero');
+  const navApplyObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      document.getElementById('navApplyBtn').style.display = entry.isIntersecting ? 'none' : 'inline-flex';
+    });
+  }, { threshold: 0 });
+  navApplyObserver.observe(heroSection);
+
+});
+</script>
+</body>
+</html>

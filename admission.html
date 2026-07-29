@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admission page for Adhir College of Education.">
+    <title>Admission | Adhir College of Education</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#0D47A1',secondary:'#F59E0B'}}}}</script>
+    <style>body{font-family:'Poppins',sans-serif;}</style>
+</head>
+<body class="bg-white">
+    <div id="site-chrome"></div>
+    <main>
+        <section class="bg-gradient-to-r from-primary to-slate-900 text-white">
+            <div class="max-w-7xl mx-auto px-5 py-16 lg:py-24 grid lg:grid-cols-2 gap-10 items-center">
+                <div>
+                    <span class="uppercase tracking-[4px] text-secondary font-semibold">Admission</span>
+                    <h1 class="text-4xl lg:text-5xl font-bold mt-4">Admission</h1>
+                    <p class="mt-6 text-white/85 leading-8 max-w-2xl">This page follows the same responsive design language as the home and about pages, with the shared sticky chrome at the top and the common footer below.</p>
+                </div>
+                <div class="bg-white/10 border border-white/15 rounded-3xl p-6 backdrop-blur-md">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="rounded-2xl bg-white/10 p-5"><h3 class="text-3xl font-bold text-secondary">2026</h3><p class="text-sm text-white/80 mt-2">Updated layout</p></div>
+                        <div class="rounded-2xl bg-white/10 p-5"><h3 class="text-3xl font-bold text-secondary">100%</h3><p class="text-sm text-white/80 mt-2">Responsive</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-8 lg:py-12 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-5">
+                <div class="grid lg:grid-cols-3 gap-6">
+                    <div class="bg-white border rounded-2xl p-8 shadow-sm">
+                        <h2 class="text-2xl font-bold text-primary">Overview</h2>
+                        <p class="text-gray-600 leading-8 mt-4">This section gives the page a polished, content-ready structure that matches the site theme.</p>
+                    </div>
+                    <div class="bg-white border rounded-2xl p-8 shadow-sm">
+                        <h2 class="text-2xl font-bold text-primary">Highlights</h2>
+                        <p class="text-gray-600 leading-8 mt-4">The layout uses cards, spacing and readable typography for mobile and desktop.</p>
+                    </div>
+                    <div class="bg-white border rounded-2xl p-8 shadow-sm">
+                        <h2 class="text-2xl font-bold text-primary">Next Step</h2>
+                        <p class="text-gray-600 leading-8 mt-4">You can replace this content with your final page-specific copy whenever you’re ready.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script>
+        async function loadSharedChrome() {
+            const response = await fetch('assets/partials/site-chrome.html');
+            const html = await response.text();
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            const bodyHtml = doc.body.innerHTML;
+            const footerIndex = bodyHtml.indexOf('<footer');
+            document.getElementById('site-chrome').innerHTML = footerIndex >= 0 ? bodyHtml.slice(0, footerIndex) : bodyHtml;
+            document.getElementById('site-footer').innerHTML = footerIndex >= 0 ? bodyHtml.slice(footerIndex) : '';
+            lucide.createIcons();
+        }
+        window.addEventListener('DOMContentLoaded', loadSharedChrome);
+    </script>
+</body>
+</html>

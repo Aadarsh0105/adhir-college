@@ -1,0 +1,253 @@
+<div class="fixed top-0 left-0 right-0 z-50">
+<div class="hidden lg:block bg-primary text-white text-sm">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+        <div class="flex items-center gap-6">
+            <!-- <div class="flex items-center gap-2">
+                <i data-lucide="phone" class="w-4 h-4 text-secondary"></i>
+                <span>Phone available on request</span>
+            </div> -->
+            <div class="flex items-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4 text-secondary"></i>
+                <span>ascenadia@gmail.com</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <i data-lucide="clock-3" class="w-4 h-4 text-secondary"></i>
+                <span>Mon - Fri : 9:00 AM - 5:00 PM</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-5">
+            <a href="notices.html" class="hover:text-secondary transition-colors duration-300">Notices</a>
+            <a href="gallery.html" class="hover:text-secondary transition-colors duration-300">Gallery</a>
+        </div>
+    </div>
+</div>
+
+<header x-data="{open:false,aboutOpen:false,academicsOpen:false}" class="sticky top-0 z-50 bg-white shadow-md border-b border-gray-100">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex items-center justify-between h-20 px-4 lg:px-6">
+            <a href="index-3.html" class="flex items-center gap-3 flex-shrink-0">
+                <img src="assets/images/logo.png" alt="Adhir College Logo" class="w-16 h-16 object-contain">
+                <div class="leading-tight">
+                    <h1 class="text-xl font-bold text-primary">Adhir College</h1>
+                    <p class="text-sm text-gray-600 uppercase">Of Education</p>
+                </div>
+            </a>
+            <nav class="hidden lg:flex items-center">
+                <ul class="flex items-center gap-7 font-medium text-gray-700">
+                    <li><a href="index-3.html" class="hover:text-primary transition">Home</a></li>
+                    <li class="relative" @click.outside="aboutOpen=false">
+                        <button @click="aboutOpen=!aboutOpen; academicsOpen=false" class="flex items-center gap-1 hover:text-primary transition">
+                            About
+                            <i data-lucide="chevron-down" class="w-4 h-4 transition" :class="{ 'rotate-180': aboutOpen }"></i>
+                        </button>
+                        <div x-show="aboutOpen" x-transition.origin.top class="absolute left-0 top-full mt-2 w-60 bg-white rounded-lg border shadow-xl overflow-hidden z-50">
+                            <a href="about.html" class="block px-5 py-3 hover:bg-gray-50">About College</a>
+                            <a href="history.html" class="block px-5 py-3 hover:bg-gray-50">History</a>
+                            <a href="vision-mission.html" class="block px-5 py-3 hover:bg-gray-50">Vision & Mission</a>
+                        </div>
+                    </li>
+                    <li class="relative" @click.outside="academicsOpen=false">
+                        <button @click="academicsOpen=!academicsOpen; aboutOpen=false" class="flex items-center gap-1 hover:text-primary transition">
+                            Academics
+                            <i data-lucide="chevron-down" class="w-4 h-4 transition" :class="{ 'rotate-180': academicsOpen }"></i>
+                        </button>
+                        <div x-show="academicsOpen" x-transition.origin.top class="absolute left-0 top-full mt-2 w-64 bg-white rounded-lg border shadow-xl overflow-hidden z-50">
+                            <a href="courses.html" class="block px-5 py-3 hover:bg-gray-50">B.Ed</a>
+                            <a href="courses.html" class="block px-5 py-3 hover:bg-gray-50">D.El.Ed</a>
+                            <a href="courses.html" class="block px-5 py-3 hover:bg-gray-50">NTT</a>
+                        </div>
+                    </li>
+                    <li><a href="faculty.html" class="hover:text-primary">Faculty</a></li>
+                    <li><a href="gallery.html" class="hover:text-primary">Gallery</a></li>
+                    <li><a href="notices.html" class="hover:text-primary">Notices</a></li>
+                </ul>
+            </nav>
+            <div class="hidden lg:block">
+                <a href="contact.html" class="bg-secondary hover:bg-primary text-white px-6 py-3 rounded-lg font-semibold transition">Contact Us</a>
+            </div>
+            <button @click="open=!open" class="lg:hidden">
+                <i data-lucide="menu" class="w-8 h-8 text-primary"></i>
+            </button>
+        </div>
+    </div>
+    <div x-show="open" x-transition @click.outside="open=false" class="lg:hidden border-t bg-white">
+        <nav class="px-5 py-5 space-y-2">
+            <a href="index-3.html" class="block py-2">Home</a>
+            <details class="group">
+                <summary class="flex justify-between py-2 cursor-pointer list-none">
+                    About
+                    <i data-lucide="chevron-down" class="w-4 group-open:rotate-180 transition"></i>
+                </summary>
+                <div class="ml-4 mt-2 space-y-2">
+                    <a href="about.html" class="block">About College</a>
+                    <a href="history.html" class="block">History</a>
+                    <a href="vision-mission.html" class="block">Vision & Mission</a>
+                </div>
+            </details>
+            <details class="group">
+                <summary class="flex justify-between py-2 cursor-pointer list-none">
+                    Academics
+                    <i data-lucide="chevron-down" class="w-4 group-open:rotate-180 transition"></i>
+                </summary>
+                <div class="ml-4 mt-2 space-y-2">
+                    <a href="courses.html" class="block">B.Ed</a>
+                    <a href="courses.html" class="block">D.El.Ed</a>
+                    <a href="courses.html" class="block">NTT</a>
+                </div>
+            </details>
+            <a href="faculty.html" class="block py-2">Faculty</a>
+            <a href="gallery.html" class="block py-2">Gallery</a>
+            <a href="notices.html" class="block py-2">Notices</a>
+            <a href="contact.html" class="mt-5 block bg-secondary text-white text-center rounded-lg py-3 font-semibold">Contact Us</a>
+        </nav>
+    </div>
+    </header>
+</div>
+<div class="h-20 lg:h-[116px]"></div>
+
+<footer class="bg-[#0B2C5F] text-white border-t-4 border-yellow-500">
+    <div class="max-w-7xl mx-auto px-6 py-8">
+        <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-5">
+
+            <!-- College Info -->
+            <div class="lg:col-span-2">
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="assets/images/logo.png" alt="College Logo"
+                        class="w-14 h-14 object-contain bg-white rounded-full p-1">
+
+                    <div>
+                        <h3 class="text-xl font-bold">
+                            Adhir College
+                        </h3>
+                        <p class="text-sm text-gray-300">
+                            Of Education
+                        </p>
+                    </div>
+                </div>
+
+                <p class="text-gray-300 leading-7 text-sm">
+                    Adhir College of Education prepares future teachers with quality
+                    education, practical exposure and a supportive academic
+                    environment.
+                </p>
+
+                <!-- Uncomment if needed -->
+                <!--
+                <div class="flex gap-3 mt-6">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-yellow-500 hover:text-[#0B2C5F] flex items-center justify-center transition">
+                        <i data-lucide="facebook"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-yellow-500 hover:text-[#0B2C5F] flex items-center justify-center transition">
+                        <i data-lucide="instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-yellow-500 hover:text-[#0B2C5F] flex items-center justify-center transition">
+                        <i data-lucide="youtube"></i>
+                    </a>
+                </div>
+                -->
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">
+                    Quick Links
+                </h4>
+
+                <ul class="space-y-2 text-sm text-gray-300">
+                    <li><a href="index-3.html" class="hover:text-yellow-400 transition">Home</a></li>
+                    <li><a href="about.html" class="hover:text-yellow-400 transition">About Us</a></li>
+                    <li><a href="courses.html" class="hover:text-yellow-400 transition">Courses</a></li>
+                    <li><a href="faculty.html" class="hover:text-yellow-400 transition">Faculty</a></li>
+                    <li><a href="gallery.html" class="hover:text-yellow-400 transition">Gallery</a></li>
+                    <li><a href="contact.html" class="hover:text-yellow-400 transition">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Academics -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">
+                    Academics
+                </h4>
+
+                <ul class="space-y-2 text-sm text-gray-300">
+                    <li><a href="courses.html" class="hover:text-yellow-400 transition">B.Ed</a></li>
+                    <li><a href="courses.html" class="hover:text-yellow-400 transition">D.El.Ed</a></li>
+                    <li><a href="courses.html" class="hover:text-yellow-400 transition">NTT</a></li>
+                    <li><a href="admission.html" class="hover:text-yellow-400 transition">Admission</a></li>
+                    <li><a href="testimonials.html" class="hover:text-yellow-400 transition">Testimonials</a></li>
+                    <li><a href="mandatory-disclosure.html" class="hover:text-yellow-400 transition">Mandatory Disclosure</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">
+                    Contact
+                </h4>
+
+                <ul class="space-y-3 text-sm text-gray-300">
+
+                    <li class="flex gap-3">
+                        <i data-lucide="map-pin" class="w-5 h-5 text-yellow-400 mt-1"></i>
+                        <span>
+                            Pattabukahuda,<br>
+                            Nadia, West Bengal
+                        </span>
+                    </li>
+
+                    <!-- Uncomment when phone is available -->
+                    <!--
+                    <li class="flex gap-3">
+                        <i data-lucide="phone" class="w-5 h-5 text-yellow-400"></i>
+                        <span>Phone available on request</span>
+                    </li>
+                    -->
+
+                    <li class="flex gap-3">
+                        <i data-lucide="mail" class="w-5 h-5 text-yellow-400"></i>
+                        <a href="mailto:ascenadia@gmail.com" class="hover:text-yellow-400">
+                            ascenadia@gmail.com
+                        </a>
+                    </li>
+
+                    <li class="flex gap-3">
+                        <i data-lucide="clock-3" class="w-5 h-5 text-yellow-400"></i>
+                        <span>
+                            Mon - Fri<br>
+                            9:00 AM - 5:00 PM
+                        </span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-300">
+
+            <p>
+                © 2026 Adhir College of Education. All Rights Reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="privacy-policy.html" class="hover:text-yellow-400 transition">
+                    Privacy Policy
+                </a>
+
+                <a href="terms-and-conditions.html" class="hover:text-yellow-400 transition">
+                    Terms & Conditions
+                </a>
+            </div>
+
+            <p>
+                Developed by
+                <a href="https://naxoratechnology.com/" target="_blank"
+                    class="text-yellow-400 hover:text-white font-semibold">
+                    Naxora Technology
+                </a>
+            </p>
+
+        </div>
+    </div>
+</footer>

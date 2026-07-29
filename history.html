@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="History of Adhir College of Education.">
+    <title>History | Adhir College of Education</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#0D47A1',secondary:'#F59E0B'}}}}</script>
+    <style>body{font-family:'Poppins',sans-serif;}</style>
+</head>
+<body class="bg-white">
+    <div id="site-chrome"></div>
+    <main>
+        <section class="bg-gradient-to-r from-primary to-slate-900 text-white">
+            <div class="max-w-7xl mx-auto px-5 py-16 lg:py-24">
+                <span class="uppercase tracking-[4px] text-secondary font-semibold">About</span>
+                <h1 class="text-4xl lg:text-5xl font-bold mt-4">Our History</h1>
+                <p class="mt-6 text-white/85 leading-8 max-w-3xl">Adhir College of Education has grown with a clear focus on teacher preparation, practical learning and community service.</p>
+            </div>
+        </section>
+        <section class="py-8 lg:py-12">
+            <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+                <div class="rounded-3xl overflow-hidden shadow-xl border">
+                    <img src="assets/images/college-campus.png" alt="College Campus" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <span class="uppercase tracking-[3px] text-secondary font-semibold">Journey</span>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-primary mt-3">Built with a commitment to teacher education</h2>
+                    <p class="text-gray-600 leading-8 mt-6 text-justify">From the beginning, the college has focused on creating a disciplined and supportive academic environment. The aim has always been to help future teachers build knowledge, confidence and classroom readiness.</p>
+                    <p class="text-gray-600 leading-8 mt-4 text-justify">Over time, the institution has strengthened its academic foundation through dedicated faculty, practical training and a student-focused approach.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script>
+        async function loadSharedChrome(){const response=await fetch('assets/partials/site-chrome.html');const html=await response.text();const doc=new DOMParser().parseFromString(html,'text/html');const bodyHtml=doc.body.innerHTML;const footerIndex=bodyHtml.indexOf('<footer');document.getElementById('site-chrome').innerHTML=footerIndex>=0?bodyHtml.slice(0,footerIndex):bodyHtml;document.getElementById('site-footer').innerHTML=footerIndex>=0?bodyHtml.slice(footerIndex):'';lucide.createIcons();}
+        window.addEventListener('DOMContentLoaded', loadSharedChrome);
+    </script>
+</body>
+</html>

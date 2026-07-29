@@ -25,7 +25,7 @@
 <header x-data="{open:false,aboutOpen:false,academicsOpen:false}" class="sticky top-0 z-50 bg-white shadow-md border-b border-gray-100">
     <div class="max-w-7xl mx-auto">
         <div class="flex items-center justify-between h-20 px-4 lg:px-6">
-            <a href="index-3.html" class="flex items-center gap-3 flex-shrink-0">
+            <a href="index.html" class="flex items-center gap-3 flex-shrink-0">
                 <img src="assets/images/logo.png" alt="Adhir College Logo" class="w-16 h-16 object-contain">
                 <div class="leading-tight">
                     <h1 class="text-xl font-bold text-primary">Adhir College</h1>
@@ -34,7 +34,7 @@
             </a>
             <nav class="hidden lg:flex items-center">
                 <ul class="flex items-center gap-7 font-medium text-gray-700">
-                    <li><a href="index-3.html" class="hover:text-primary transition">Home</a></li>
+                    <li><a href="index.html" class="hover:text-primary transition">Home</a></li>
                     <li class="relative" @click.outside="aboutOpen=false">
                         <button @click="aboutOpen=!aboutOpen; academicsOpen=false" class="flex items-center gap-1 hover:text-primary transition">
                             About
@@ -72,7 +72,7 @@
     </div>
     <div x-show="open" x-transition @click.outside="open=false" class="lg:hidden border-t bg-white">
         <nav class="px-5 py-5 space-y-2">
-            <a href="index-3.html" class="block py-2">Home</a>
+            <a href="index.html" class="block py-2">Home</a>
             <details class="group">
                 <summary class="flex justify-between py-2 cursor-pointer list-none">
                     About
@@ -154,7 +154,7 @@
                 </h4>
 
                 <ul class="space-y-2 text-sm text-gray-300">
-                    <li><a href="index-3.html" class="hover:text-yellow-400 transition">Home</a></li>
+                    <li><a href="index.html" class="hover:text-yellow-400 transition">Home</a></li>
                     <li><a href="about.html" class="hover:text-yellow-400 transition">About Us</a></li>
                     <li><a href="courses.html" class="hover:text-yellow-400 transition">Courses</a></li>
                     <li><a href="faculty.html" class="hover:text-yellow-400 transition">Faculty</a></li>
